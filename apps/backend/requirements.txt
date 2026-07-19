@@ -1,0 +1,21 @@
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.14.0
+pydantic[email]==2.10.3
+pydantic-settings==2.6.1
+PyJWT==2.10.1
+argon2-cffi==23.1.0
+httpx==0.28.1
+celery[redis]==5.4.0
+redis==5.2.1
+python-multipart==0.0.20
+structlog==24.4.0
+# Optional AI / vector dependencies (graceful fallback if unavailable)
+qdrant-client==1.12.1
+langgraph==0.2.60
+langchain-core==0.3.28
+# Optional vision dependencies (install separately for CV features)
+# opencv-python-headless>=4.10.0
+# mediapipe>=0.10.14

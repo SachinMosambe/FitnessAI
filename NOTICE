@@ -1,0 +1,24 @@
+# NOTICE — Third-party attributions for VitalOS
+
+This product uses open datasets and libraries. Key dataset attributions:
+
+## free-exercise-db
+- Source: https://github.com/yuhonas/free-exercise-db
+- License: Unlicense (public domain)
+- Note: Exercise data only; media assets are not redistributed from that repo.
+
+## USDA FoodData Central
+- Source: https://fdc.nal.usda.gov/
+- License: US Government public domain
+
+## Open Food Facts
+- Source: https://world.openfoodfacts.org/
+- License: Open Database License (ODbL)
+- Attribution required; share-alike applies to derived database dumps.
+
+## wger (optional supplement)
+- Source: https://wger.de/
+- License: CC-BY-SA
+- Attribution required when used.
+
+See docs/03-open-source-audit.md for the full license audit.

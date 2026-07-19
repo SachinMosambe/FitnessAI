@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 40 33% 97%;
+  --foreground: 160 30% 12%;
+  --card: 0 0% 100%;
+  --card-foreground: 160 30% 12%;
+  --primary: 158 64% 32%;
+  --primary-foreground: 0 0% 100%;
+  --muted: 40 20% 92%;
+  --muted-foreground: 160 10% 40%;
+  --accent: 24 85% 48%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 72% 51%;
+  --border: 40 15% 85%;
+  --radius: 0.75rem;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-geist-sans: "DM Sans", system-ui, sans-serif;
+}
+
+.dark {
+  --background: 160 25% 8%;
+  --foreground: 40 20% 96%;
+  --card: 160 20% 12%;
+  --card-foreground: 40 20% 96%;
+  --primary: 158 55% 45%;
+  --primary-foreground: 160 30% 8%;
+  --muted: 160 15% 16%;
+  --muted-foreground: 40 10% 65%;
+  --accent: 24 80% 55%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 65% 55%;
+  --border: 160 12% 22%;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 10% -10%, hsl(158 50% 40% / 0.12), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 0%, hsl(24 80% 50% / 0.08), transparent);
+    min-height: 100vh;
+  }
+}

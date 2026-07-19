@@ -1,0 +1,15 @@
+FROM node:22-alpine
+WORKDIR /app
+
+# Shared types package (file: dependency)
+COPY packages/shared-types /packages/shared-types
+COPY apps/web/package.json ./
+
+# Rewrite file dependency path for container layout
+RUN sed -i 's|"file:../../packages/shared-types"|"file:/packages/shared-types"|g' package.json \
+  && npm install
+
+COPY apps/web .
+ENV NEXT_TELEMETRY_DISABLED=1
+EXPOSE 3000
+CMD ["npm", "run", "dev", "--", "-H", "0.0.0.0"]
